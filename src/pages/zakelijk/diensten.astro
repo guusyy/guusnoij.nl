@@ -7,7 +7,7 @@ import { navZakelijk, maak, beloftes } from '../../data/zakelijk';
 ---
 <Basis modus="donker" taal="nl" ondertitel="DESIGN & DEVELOPMENT" nav={navZakelijk}
   titel="Diensten · Guus Noij Design & Development"
-  omschrijving="Websites en webshops, maatwerk en webapps die dure pakketten vervangen, automatisering met AI, design en huisstijl, digitale veiligheid, hosting en beheer.">
+  omschrijving="Websites inclusief ontwerp, maatwerk en automatisering die handwerk en dure pakketten vervangen, en beheer en veiligheid voor een vast bedrag.">
   <Kop label="Diensten" titel="Wat ik maak" vt="diensten">
     <p class="intro">Van een nieuwe website tot een eigen systeem dat een duur pakket vervangt. Alles onder één dak, van idee tot beheer.</p>
   </Kop>
@@ -41,8 +41,7 @@ import { navZakelijk, maak, beloftes } from '../../data/zakelijk';
 
 <style>
   .raster { display: grid; gap: 1px; background: var(--lijn); border: 1px solid var(--lijn); border-radius: .8rem; overflow: hidden; }
-  @media (min-width: 40rem) { .raster { grid-template-columns: repeat(2, 1fr); } }
-  @media (min-width: 60rem) { .raster { grid-template-columns: repeat(3, 1fr); } }
+  @media (min-width: 52rem) { .raster { grid-template-columns: repeat(3, 1fr); } }
   .raster article { padding: 1.75rem; background: var(--bg); transition: background .25s; scroll-margin-top: 2rem; }
   .raster article:hover, .raster article:target { background: var(--vlak); }
   .nr { font-size: .8rem; color: var(--blauw); }

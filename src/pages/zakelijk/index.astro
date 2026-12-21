@@ -9,7 +9,7 @@ import { grafiek, bedrijf, websiteZakelijk } from '../../data/schema';
 <Basis
   modus="donker" taal="nl" ondertitel="DESIGN & DEVELOPMENT" nav={navZakelijk}
   titel="Guus Noij Design & Development · websites en maatwerk"
-  omschrijving="Websites, maatwerk, automatisering, digitale veiligheid en hosting voor bedrijven. Van strategie en ontwerp tot ontwikkeling en beheer, met één vast aanspreekpunt in Gennep."
+  omschrijving="Websites, maatwerk en automatisering, beheer en veiligheid voor bedrijven. Van ontwerp tot ontwikkeling en beheer, met één vast aanspreekpunt in Gennep."
   schema={grafiek(bedrijf, websiteZakelijk)}
 >
   <section class="held">
@@ -42,7 +42,7 @@ import { grafiek, bedrijf, websiteZakelijk } from '../../data/schema';
       <h2 class="kop2">Wat ik maak</h2>
       <ul class="kort">
         {maak.map((m, i) => (
-          <li><a href={`${ZAKELIJK}diensten/#${i + 1}`}><span class="nr mono">{String(i + 1).padStart(2, '0')}</span><span class="t">{m.titel}</span><span class="pijl">→</span></a></li>
+          <li><a href={`${ZAKELIJK}diensten/#${i + 1}`}><span class="nr mono">{String(i + 1).padStart(2, '0')}</span><span class="t">{m.titel}<span class="uitleg">{m.kort}</span></span><span class="pijl">→</span></a></li>
         ))}
       </ul>
     </div>
@@ -69,10 +69,11 @@ import { grafiek, bedrijf, websiteZakelijk } from '../../data/schema';
   .herkenbaar li::before { content: '?'; position: absolute; left: 1.15rem; top: 1.05rem; font: 700 1rem/1.6 var(--mono); color: var(--blauw); }
 
   .kort { list-style: none; padding: 0; margin: 0; display: grid; border-top: 1px solid var(--lijn); }
-  @media (min-width: 48rem) { .kort { grid-template-columns: 1fr 1fr; column-gap: 3rem; } }
   .kort a { display: flex; gap: 1rem; align-items: baseline; padding: 1.1rem 0; border-bottom: 1px solid var(--lijn); color: var(--tekst); text-decoration: none; font: 500 1.1rem/1.3 var(--mono); }
   .kort .nr { font-size: .8rem; color: var(--blauw); }
-  .kort .t { flex: 1; }
+  .kort .t { flex: 1; display: grid; gap: .35rem 2rem; align-items: baseline; }
+  .kort .uitleg { font: 400 1rem/1.5 var(--sans); color: var(--zacht); }
+  @media (min-width: 52rem) { .kort .t { grid-template-columns: 1fr 1.3fr; } }
   .kort .pijl { color: var(--zacht); transition: transform .2s, color .2s; }
   .kort a:hover .pijl { transform: translateX(4px); color: var(--blauw); }
 </style>

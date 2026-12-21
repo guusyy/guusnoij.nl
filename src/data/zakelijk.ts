@@ -16,12 +16,21 @@ export const herkenbaar = [
 ];
 
 export const maak = [
-  { titel: 'Websites & webshops', tekst: 'Snel, goed vindbaar en eenvoudig zelf bij te houden. Een site die werkt voor je bedrijf, niet andersom.' },
-  { titel: 'Maatwerk & webapps', tekst: 'Portalen, tools en interne systemen die passen bij hoe jij werkt. Ook als vervanger van een duur pakket: zonder licentiekosten per gebruiker, en van jou.' },
-  { titel: 'Automatisering & AI', tekst: 'Koppelingen en slimme workflows die terugkerend werk uit handen nemen, zodat jij tijd overhoudt voor je vak.' },
-  { titel: 'Design & huisstijl', tekst: 'Van logo tot complete visuele identiteit, en de vertaling daarvan naar alles wat online staat.' },
-  { titel: 'Digitale veiligheid', tekst: 'AI maakt aanvallen slimmer, maar ook je verdediging. Ik beveilig je websites, apps en accounts, en leer je team phishing herkennen.' },
-  { titel: 'Hosting & beheer', tekst: 'Ik houd je website actief veilig en up-to-date, met dagelijkse back-ups. Ook na de livegang blijf ik je aanspreekpunt.' },
+  {
+    titel: 'Websites',
+    kort: 'Van ontwerp tot livegang, en makkelijk zelf bij te houden.',
+    tekst: 'Een snelle, goed vindbare website die je makkelijk zelf bijhoudt. Ik doe het ontwerp en de bouw. Een webshop of een frisse huisstijl kan er ook bij.',
+  },
+  {
+    titel: 'Maatwerk & automatisering',
+    kort: 'Eigen tools en koppelingen die handwerk overnemen.',
+    tekst: 'Portalen, interne tools en koppelingen die passen bij hoe jij werkt, met AI waar dat helpt. Ook als vervanger van een duur pakket: zonder licentiekosten per gebruiker, en van jou.',
+  },
+  {
+    titel: 'Beheer & veiligheid',
+    kort: 'Je website veilig, up-to-date en in goede handen.',
+    tekst: 'Hosting, updates en dagelijkse back-ups voor een vast bedrag. Ik houd je website veilig en blijf ook na de livegang je aanspreekpunt.',
+  },
 ];
 
 export const beloftes = [
