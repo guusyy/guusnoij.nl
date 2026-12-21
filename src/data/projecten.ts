@@ -15,7 +15,7 @@ import jongnl from '../assets/projecten/jongnl-gennep-cover.jpg';
 import plana from '../assets/projecten/plan-a-nijmegen-website-cover.jpg';
 import esp from '../assets/projecten/esp-centrum-cover.jpg';
 import brandweer from '../assets/projecten/learning-and-content-system-for-hydrolic-cover.jpg';
-import auto from '../assets/projecten/car-configurator-app-cover.jpg';
+import arrivals from '../assets/projecten/arrivals-departures-cover.jpg';
 
 export interface Project {
   slug: string;
@@ -57,7 +57,6 @@ export const projecten: Project[] = [
     tags: ['Full-stack', 'Next.js', 'Prisma', 'Auth'],
     status: 'Live',
     links: [
-      { label: 'prima-plek.nl', url: 'https://prima-plek.nl' },
       { label: 'App', url: 'https://prima-plek.vercel.app/' },
     ],
     stack: 'T3 stack: Next.js, Prisma, tRPC and Tailwind CSS',
@@ -128,16 +127,20 @@ export const projecten: Project[] = [
     ],
   },
   {
-    slug: 'car-configurator',
-    naam: 'Car configurator app',
-    kort: 'An (old) hobby project to learn the basics of Vue.',
-    cover: auto,
-    tags: ['Vue', 'Front-end'],
-    links: [{ label: 'Live demo', url: 'https://stately-fairy-2221b6.netlify.app/' }],
-    stack: 'Vue',
+    slug: 'arrivals-departures',
+    naam: 'Arrivals / Departures',
+    kort: 'A small event from nature every day, on a digital LED board.',
+    cover: arrivals,
+    tags: ['Fan project', 'Canvas', 'Cloudflare Workers'],
+    status: 'Live',
+    links: [
+      { label: 'arrivals-departures.guusnoij.nl', url: 'https://arrivals-departures.guusnoij.nl' },
+      { label: 'About the artwork', url: 'https://www.spoorbeeld.nl/databank/arrivals-departures' },
+    ],
+    stack: 'TypeScript, canvas and Cloudflare Workers',
     tekst: [
-      'Before I worked as a professional front-end developer, I made several small projects to learn to code and to use the (then upcoming) front-end frameworks like Vue and React.',
-      'This is one of those small projects.',
+      'A small fan project based on Arrivals / Departures by artist Marcus Coates: the LED board at Utrecht Central Station that shows what is happening in nature today.',
+      'The site shows only the text of the day, drawn LED by LED. All texts are by the artist. Go and see the real one if you are in Utrecht.',
     ],
   },
 ];
