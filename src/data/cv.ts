@@ -13,8 +13,8 @@ export const werk = [
     periode: 'Apr 2025 – present',
     tekst: 'Front-end for a European crypto platform, with hands-on React and TypeScript.',
     punten: [
-      'Ran the project for the marketing website, btcdirect.eu',
-      'Part of the team behind the AI-first rebuild of the on/off-ramp platform, live since December 2026',
+      'Marketing website btcdirect.eu',
+      'AI-first rebuild of the on/off-ramp platform, live since December 2026',
     ],
   },
   {
